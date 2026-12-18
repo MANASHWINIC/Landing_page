@@ -11,8 +11,8 @@ A responsive, cinematic landing page for House of Mahadevaiah Studios, built for
 - Services (brand films, digital commercials, animated commercials, social media content, product shoots, creative strategy)
 - Portfolio with placeholder projects
 - How we work and Why us
-- Enquiry form with goal picker and budget range
+- Enquiry form with goal picker.
 
 ## Built with
 
-HTML, CSS and vanilla JavaScript. No frameworks or build step.
+HTML, CSS and vanilla JavaScript.
